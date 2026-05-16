@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <rect width="48" height="48" rx="10" fill="#1a1a1a"/>
+  <rect x="8" y="22" width="32" height="12" rx="2" fill="#FFD100"/>
+  <rect x="10" y="14" width="20" height="10" rx="2" fill="#FFD100"/>
+  <circle cx="14" cy="36" r="3" fill="#888"/>
+  <circle cx="34" cy="36" r="3" fill="#888"/>
+  <text x="24" y="11" text-anchor="middle" font-size="5" fill="#fff" font-family="system-ui,sans-serif" font-weight="700">HELSINKI</text>
+</svg>

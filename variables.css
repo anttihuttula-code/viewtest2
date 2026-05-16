@@ -1,0 +1,35 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-elevated: #141414;
+  --bg-card: #1a1a1a;
+  --bg-card-hover: #222222;
+  --charcoal: #2a2a2a;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-gold: rgba(212, 175, 55, 0.35);
+
+  --gold: #d4af37;
+  --gold-light: #f5d76e;
+  --gold-dark: #b8962e;
+  --gold-muted: rgba(212, 175, 55, 0.15);
+
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.62);
+  --text-dim: rgba(255, 255, 255, 0.42);
+
+  --green: #3ddc84;
+  --green-glow: rgba(61, 220, 132, 0.45);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.45);
+  --shadow-gold: 0 0 20px rgba(212, 175, 55, 0.12);
+
+  --font: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --header-h: 56px;
+  --nav-h: 64px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --max-w: 480px;
+}
